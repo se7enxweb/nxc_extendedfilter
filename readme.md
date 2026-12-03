@@ -8,3 +8,5 @@ This is extendedattribte filter, which allows you to use as many extended attrib
 Tutorials
 ---------
 - [eZ Publish Extended Attribute Filters](http://blog.nxcgroup.com/2012/ez-publish-extended-attribute-filters/)
+
+**Official status:** Officially Approved for Exponential 6.
